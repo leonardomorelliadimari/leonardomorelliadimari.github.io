@@ -1,0 +1,1 @@
+import{v as c}from"./base-qCDDbEtY.js";const o=[...document.querySelectorAll(".soglia-figura img")];c(()=>{},Promise.all(o.map(e=>e.decode().catch(()=>{}))).then(()=>document.documentElement.classList.add("acceso")));
