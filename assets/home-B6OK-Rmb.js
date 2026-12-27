@@ -1,1 +1,0 @@
-import{v as c}from"./base-BvX_Lc_l.js";const o=[...document.querySelectorAll(".soglia-figura img")];c(()=>{},Promise.all(o.map(e=>e.decode().catch(()=>{}))).then(()=>document.documentElement.classList.add("acceso")));
