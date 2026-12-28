@@ -14,12 +14,12 @@
 <link rel="preload" href="/fonts/sorts-mill-goudy-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
 <script>document.documentElement.classList.add('js')</script>
-  <script type="module" crossorigin src="/assets/storia-BU9NozZk.js"></script>
-  <link rel="modulepreload" crossorigin href="/assets/base-BySqmI8W.js">
-  <link rel="modulepreload" crossorigin href="/assets/preload-helper-BXl3LOEh.js">
+  <script type="module" crossorigin src="/assets/storia-Y_Yy1Ed9.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/base-Cun042Jg.js">
   <link rel="modulepreload" crossorigin href="/assets/SplitText-DOsOkjPj.js">
-  <link rel="modulepreload" crossorigin href="/assets/quadri-6BQ5XiX9.js">
-  <link rel="stylesheet" crossorigin href="/assets/base-zbfCJ4Np.css">
+  <link rel="modulepreload" crossorigin href="/assets/quadri-BLXdx35m.js">
+  <link rel="modulepreload" crossorigin href="/assets/anello-B1Xj4e0c.js">
+  <link rel="stylesheet" crossorigin href="/assets/base-L_IyOH3v.css">
 </head>
 <body>
 <a class="salta" href="#contenuto">Vai al contenuto</a>
@@ -45,16 +45,16 @@
   </section>
   <section class="quadro-s" data-nome="La strada">
     <div class="sfondo notte"></div>
-    <div class="giostra" id="giostra" data-libero><canvas role="img" aria-label="Il plastico del quartiere intorno al Duomo, da girare con la mano: il Corso degli Adimari è in rosso, le due torri degli Adimari in oro" width="1200" height="900"></canvas><span class="gira" aria-hidden="true">Giralo con la mano</span></div>
-    <div class="parole lato-d"><h2 class="grande">Corso degli Adimari</h2><p>È il tratto di via dei Calzaiuoli più vicino al Duomo, e portava il nome degli Adimari. Tra il 1842 e il 1844 fu allargato e quasi tutto fu abbattuto. Restano due delle loro torri: qui sono in oro.</p><button class="tasto" type="button" data-apre="corso">Entra nella strada</button></div>
+    <div class="plastico" id="plastico" data-libero><canvas tabindex="0" role="img" aria-label="Il plastico di Firenze intorno al Duomo, da girare con la mano: il Corso degli Adimari è la strada in rosso, le due torri degli Adimari sono in oro"></canvas><svg aria-hidden="true"><path/></svg><div class="nomi" aria-hidden="true"></div></div>
+    <div class="parole lato-d"><h2 class="grande">Corso degli Adimari</h2><p>È la strada in rosso: oggi è via dei Calzaiuoli, accanto al Duomo. Era piena delle case degli Adimari. Restano due delle loro torri, qui in oro.</p><p class="dopo gira" aria-hidden="true">Trascina per girare</p></div>
   </section>
   <section class="quadro-s" data-nome="Il cassone">
     <div class="sfondo panno panno-2"><img src="/storia/cassone.webp" alt="Il Cassone Adimari: cinque coppie danzano sotto un lungo drappo bianco e rosso, davanti al Battistero" width="5447" height="1266" loading="lazy"></div>
     <div class="parole basso"><h2 class="grande">Il Cassone Adimari</h2><p>Una festa di nozze nella strada degli Adimari, dipinta verso il 1450 dallo Scheggia, il fratello di Masaccio. È alla Galleria dell’Accademia, a Firenze.</p><button class="tasto" type="button" data-apre="cassone">Guardalo da vicino</button></div>
   </section>
-  <section class="quadro-s" data-nome="Dante">
-    <div class="sfondo lento a-destra"><img src="/antico/dante.webp" alt="Filippo Argenti alza la mano su Dante, dipinti alla maniera del Cassone Adimari" width="1500" height="1125" loading="lazy"></div>
-    <div class="parole lato-s"><h2 class="grande">Lo schiaffo a Dante</h2><p>Si racconta che Filippo Argenti, un Adimari, diede uno schiaffo a Dante. Il poeta lo mise all’<i>Inferno</i>, nel fango dello Stige. Boccaccio lo dice <a href="https://it.wikisource.org/wiki/Decameron/Giornata_nona/Novella_ottava" target="_blank" rel="noopener">«uom grande e nerboruto e forte»</a>.</p><button class="tasto" type="button" data-apre="dante">Guarda la scena</button></div>
+  <section class="quadro-s" data-nome="Dante" id="schiaffo">
+    <div class="sfondo"><video poster="/film/schiaffo.webp" data-src="/film/schiaffo.mp4" data-src-piccolo="/film/schiaffo_m.mp4" muted playsinline preload="none" aria-label="Filippo Argenti litiga con Dante davanti al Battistero e gli dà uno schiaffo"></video></div>
+    <div class="parole lato-d"><h2 class="grande">Lo schiaffo a Dante</h2><p>Si racconta che Filippo Argenti, un Adimari, diede uno schiaffo a Dante. Il poeta lo mise all’<i>Inferno</i>, nel fango dello Stige.</p><div class="dopo due-tasti"><button class="tasto" type="button" data-apre="dante">I versi di Dante</button><button class="rivedi" type="button">Rivedi</button></div></div>
   </section>
   <section class="quadro-s" data-nome="Le date" id="date">
     <div class="sfondo notte"></div>
@@ -76,21 +76,6 @@
 </div>
 </main>
 
-<section class="fondo" id="corso" role="dialog" aria-modal="true" aria-label="Corso degli Adimari" hidden data-lenis-prevent>
-  <div class="fondo-corsa" style="--lungo:420vh"><div class="palco">
-    <canvas id="strada" role="img" aria-label="Una passeggiata nel Corso degli Adimari, dipinto alla maniera del Cassone, tra torri, botteghe e la loggia di famiglia, fino al Battistero"></canvas><div class="vernice" aria-hidden="true"></div>
-    <div class="testi">
-      <div class="passo" data-da="-1" data-a="0.12"><h2>Corso degli Adimari</h2><p>Nel Medioevo questa strada portava il nome degli Adimari. Oggi è il tratto di via dei Calzaiuoli più vicino al Duomo.</p></div>
-      <div class="passo" data-da="0.17" data-a="0.31"><h2>1173</h2><p>Un Adimari è già tra i consoli di Firenze. Le case e le torri della strada sono quasi tutte della famiglia.</p></div>
-      <div class="passo" data-da="0.35" data-a="0.49"><h2>La Neghittosa</h2><p>All’angolo con via delle Oche c’è la loggia degli Adimari. La chiamano così, la pigra, perché ci si ritrovano gli sfaccendati.</p></div>
-      <div class="passo" data-da="0.53" data-a="0.66"><h2>1248</h2><p>Vincono i ghibellini. Gli Adimari, guelfi, lasciano la città, e la loro torre del Guardamorto viene abbattuta.</p></div>
-      <div class="passo" data-da="0.70" data-a="0.82"><h2>1842</h2><p>La strada viene allargata. Case e loggia spariscono; di due torri restano le tracce.</p></div>
-      <div class="passo" data-da="0.88" data-a="1.2"><h2>San Giovanni</h2><p>In fondo c’è il Battistero. Qui, verso il 1450, lo Scheggia mise in scena la festa del Cassone.</p></div>
-    </div>
-  </div></div>
-  <button class="torna" type="button">Torna alla storia</button>
-</section>
-
 <section class="fondo rosso" id="cassone" role="dialog" aria-modal="true" aria-label="Il Cassone Adimari" hidden data-lenis-prevent>
   <div class="fondo-corsa" style="--lungo:420vh"><div class="palco">
     <div class="quadro"><img data-src="/storia/cassone.webp" data-srcset="/storia/cassone_m.webp 2400w, /storia/cassone.webp 5447w" sizes="300vw" width="5447" height="1266" alt="Il Cassone Adimari visto da vicino"></div>
@@ -105,20 +90,10 @@
   <button class="torna" type="button">Torna alla storia</button>
 </section>
 
-<section class="fondo" id="dante" role="dialog" aria-modal="true" aria-label="Dante e gli Adimari" hidden data-lenis-prevent>
-  <div class="fondo-corsa" style="--lungo:560vh"><div class="palco">
-    <canvas id="carta" role="img" aria-label="Animazione dipinta come il Cassone Adimari: Filippo Argenti arriva a cavallo, litiga con Dante e gli dà uno schiaffo; poi Dante lo ritrova nel fango dello Stige"></canvas><div class="vernice" aria-hidden="true"></div>
-    <div class="testi">
-      <div class="passo" data-da="0.015" data-a="0.235"><h2>Filippo Argenti</h2><p>Era un Adimari, del ramo dei Cavicciuoli. Boccaccio racconta che ferrava il cavallo d’argento, e da lì il soprannome.</p></div>
-      <div class="passo" data-da="0.315" data-a="0.455"><h2>La lite</h2><p>Si racconta che un giorno, a Firenze, venne alle parole con Dante.</p></div>
-      <div class="passo" data-da="0.565" data-a="0.69"><h2>Lo schiaffo</h2><p>«Diede uno schiaffo a Dante», dicono le <a href="https://www.treccani.it/enciclopedia/filippo-argenti_(Enciclopedia-Dantesca)/" target="_blank" rel="noopener">Chiose Selmi</a>, un antico commento all’<i>Inferno</i>. Forse è solo una leggenda.</p></div>
-      <div class="passo" data-da="0.80" data-a="1.2"><h2>La risposta</h2><p class="versi">Tutti gridavano: «A Filippo Argenti!»;<br>e ’l fiorentino spirito bizzarro<br>in sé medesmo si volvea co’ denti.</p><p><a href="https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_VIII" target="_blank" rel="noopener"><i>Inferno</i>, VIII, 61-63</a></p></div>
-    </div>
-  </div></div>
-  <div class="paradiso">
-    <h2>Poi, in Paradiso, tocca a tutti gli Adimari</h2>
-    <blockquote><p>L’oltracotata schiatta che s’indraca<br>dietro a chi fugge, e a chi mostra ’l dente<br>o ver la borsa, com’ agnel si placa</p></blockquote>
-    <p>Draghi con chi scappa, agnelli con chi mostra i denti, o la borsa. Il ramo di Filippo stava con i Neri, la parte che mandò Dante in esilio, e suo fratello Boccaccino si oppose sempre al ritorno del poeta. <a href="https://it.wikisource.org/wiki/Divina_Commedia/Paradiso/Canto_XVI" target="_blank" rel="noopener"><i>Paradiso</i>, XVI, 115-117</a></p>
+<section class="fondo versi-dante" id="dante" role="dialog" aria-modal="true" aria-label="Dante e gli Adimari" hidden data-lenis-prevent>
+  <div class="fondo-corsa">
+    <article><h2>All’Inferno, Filippo</h2><blockquote><p>Tutti gridavano: «A Filippo Argenti!»;<br>e ’l fiorentino spirito bizzarro<br>in sé medesmo si volvea co’ denti.</p></blockquote><p><a href="https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_VIII" target="_blank" rel="noopener"><i>Inferno</i>, VIII, 61-63</a></p><p>Era del ramo dei Cavicciuoli. Boccaccio racconta che ferrava il cavallo d’argento, e da lì il soprannome; lo dice <a href="https://it.wikisource.org/wiki/Decameron/Giornata_nona/Novella_ottava" target="_blank" rel="noopener">«uom grande e nerboruto e forte»</a>. Dello schiaffo parlano le <a href="https://www.treccani.it/enciclopedia/filippo-argenti_(Enciclopedia-Dantesca)/" target="_blank" rel="noopener">Chiose Selmi</a>, un antico commento all’<i>Inferno</i>. Forse è solo una leggenda.</p></article>
+    <article><h2>In Paradiso, tutti gli Adimari</h2><blockquote><p>L’oltracotata schiatta che s’indraca<br>dietro a chi fugge, e a chi mostra ’l dente<br>o ver la borsa, com’ agnel si placa</p></blockquote><p><a href="https://it.wikisource.org/wiki/Divina_Commedia/Paradiso/Canto_XVI" target="_blank" rel="noopener"><i>Paradiso</i>, XVI, 115-117</a></p><p>Draghi con chi scappa, agnelli con chi mostra i denti, o la borsa. Il ramo di Filippo stava con i Neri, la parte che mandò Dante in esilio, e suo fratello Boccaccino si oppose sempre al ritorno del poeta.</p></article>
   </div>
   <button class="torna" type="button">Torna alla storia</button>
 </section>

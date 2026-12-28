@@ -1,1 +1,0 @@
-import{$ as t,v as i}from"./base-BySqmI8W.js";import{q as r}from"./quadri-6BQ5XiX9.js";import"./SplitText-DOsOkjPj.js";let o;const e=t(".sfondo img");i(a=>o?.giro(a),e.decode().catch(()=>{}).then(()=>document.fonts.ready).then(()=>{o=r(t("#scena"),{auto:11}),o.vai(0)}));
